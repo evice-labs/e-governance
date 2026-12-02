@@ -1,13 +1,13 @@
 {
   "name": "dao_miniapp",
   "display_name": "Logos Governance",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "ui_qml",
   "interface": "universal",
   "category": "governance",
   "description": "Decentralized Anonymous Voting dApp powered by Wallez Identity Accountability",
   "view": "qml/Main.qml",
-  "icon": "assets/daoLogo.png",
+  "icon": "qml/assets/daoLogo.png",
   "dependencies": ["e_wallet_core"],
   "nix": {
     "packages": {
