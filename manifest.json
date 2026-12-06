@@ -9,6 +9,6 @@
   "manifestVersion": "0.6.0",
   "name": "dao_miniapp",
   "type": "ui_qml",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "view": "qml/Main.qml"
 }

@@ -40,7 +40,7 @@ Item {
             id: "1",
             title: "Community Treasury Allocation & Ecosystem Seed",
             category: "Treasury",
-            proposer: "Public/D7ADNV9oTPsS1qT5swbLsec4SZfsHodvJqkw4QqYGMBV",
+            proposer: "Public/4VCQdNTLDSuex6EyVW7zGDo6EKN6C2FdA9wbYVWLWXak",
             description: "Allocate 500,000 LEZ tokens from the community treasury to fund foundational developer tooling, documentation, and reference dApps demonstrating native Logos Execution Zone capabilities.",
             quorumRequired: 100000,
             yesVotes: 78500,

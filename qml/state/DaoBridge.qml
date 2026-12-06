@@ -127,8 +127,8 @@ Item {
         }
 
         // Canonical Program ID on LEZ Testnet (clean Base58 required by lee::AccountId::from_str)
-        var daoProgramId = "D7ADNV9oTPsS1qT5swbLsec4SZfsHodvJqkw4QqYGMBV";
-        var rawPayer = bridge.activeAccountAddress || "D7ADNV9oTPsS1qT5swbLsec4SZfsHodvJqkw4QqYGMBV";
+        var daoProgramId = "4VCQdNTLDSuex6EyVW7zGDo6EKN6C2FdA9wbYVWLWXak";
+        var rawPayer = bridge.activeAccountAddress || "4VCQdNTLDSuex6EyVW7zGDo6EKN6C2FdA9wbYVWLWXak";
         var payerId = rawPayer.replace(/^Public\//, "").replace(/^Private\//, "");
 
         var calldataHex = encodeBorshBallotCalldata(nullifier, proposalId, voteOption, signature);

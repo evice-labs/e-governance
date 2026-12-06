@@ -169,9 +169,9 @@ def main():
         payer_raw = valid_accounts[0].get("account_id") or valid_accounts[0].get("address")
         payer_clean = payer_raw.replace("Public/", "").replace("Private/", "")
 
-        dao_program = b"D7ADNV9oTPsS1qT5swbLsec4SZfsHodvJqkw4QqYGMBV"
+        dao_program = b"4VCQdNTLDSuex6EyVW7zGDo6EKN6C2FdA9wbYVWLWXak"
         payer = payer_clean.encode()
-        mentions = json.dumps([payer_clean, "D7ADNV9oTPsS1qT5swbLsec4SZfsHodvJqkw4QqYGMBV"]).encode()
+        mentions = json.dumps([payer_clean, "4VCQdNTLDSuex6EyVW7zGDo6EKN6C2FdA9wbYVWLWXak"]).encode()
         calldata = ballot_hex
         desc = b"Vote YES on DAO Proposal #1"
 
