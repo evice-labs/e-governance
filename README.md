@@ -50,7 +50,7 @@ The **Logos DAO Governance Mini-App** is the canonical reference dApp demonstrat
 ## 2. Key Cryptographic Primitives (Domain 6)
 
 1. **Master Identity Commitment ($C$):**
-   A persistent 32-byte hash representing verified citizenship in the Logos ecosystem. Evaluators and dApps can verify citizen status without ever learning the voter's private keys or wallet addresses.
+   A persistent 32-byte hash representing verified citizenship on the Logos Execution Zone (LEZ). Evaluators and dApps can verify citizen status without ever learning the voter's private keys or wallet addresses.
 
 2. **Deterministic Scoped Nullifiers ($N_s$):**
    Derived specifically for each proposal:
